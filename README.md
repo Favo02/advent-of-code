@@ -11,21 +11,21 @@
 ![2023](https://img.shields.io/badge/2023-50_stars-gold)
 ![2024](https://img.shields.io/badge/2024-50_stars-gold)
 ![2025](https://img.shields.io/badge/2025-24_stars-gold)
-![2026](https://img.shields.io/badge/2022-2_stars-gold)
+![2026](https://img.shields.io/badge/2022-4_stars-gold)
 
-![Total](https://img.shields.io/badge/Total-220_stars-gold)
+![Total](https://img.shields.io/badge/Total-222_stars-gold)
 
 ## Placements and Timings
 
 <details>
   <summary>2026</summary>
 
-| Day | Name                                              | Time     | Time     | ~Rank |
-| :-: | ------------------------------------------------- | -------- | -------- | ----- |
-| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1) | 00:02:51 | 00:03:33 | ~200  |
+| Day | Name                                                        | Time     | Time     | ~Rank |
+| :-: | ----------------------------------------------------------- | -------- | -------- | ----- |
+| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)           | 00:02:51 | 00:03:33 | ~200  |
+| 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | 00:05:01 | 00:14:32 | ~450  |
 
-<!-- | 02  | [Gift Shop](https://adventofcode.com/2026/day/2)            | 00:05:35 | 00:19:58 | ~1500 |
-| 03  | [Lobby](https://adventofcode.com/2026/day/3)                | 00:05:09 | 00:23:55 | ~1700 |
+<!-- | 03  | [Lobby](https://adventofcode.com/2026/day/3)                | 00:05:09 | 00:23:55 | ~1700 |
 | 04  | [Printing Department](https://adventofcode.com/2026/day/4)  | 00:06:34 | 00:11:06 | ~800  |
 | 05  | [Cafeteria](https://adventofcode.com/2026/day/5)            | 00:03:15 | 00:16:43 | ~900  |
 | 06  | [Trash Compactor](https://adventofcode.com/2026/day/6)      | 00:06:39 | 00:18:19 | ~600  |
