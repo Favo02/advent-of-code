@@ -24,9 +24,9 @@
 | :-: | ----------------------------------------------------------- | -------- | -------- | ----- |
 | 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)           | 00:02:51 | 00:03:33 | ~200  |
 | 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | 00:05:01 | 00:14:32 | ~450  |
+| 03  | [Lobby](https://adventofcode.com/2026/day/3)                | 00:10:55 | 00:29:27 | ~1200 |
 
-<!-- | 03  | [Lobby](https://adventofcode.com/2026/day/3)                | 00:05:09 | 00:23:55 | ~1700 |
-| 04  | [Printing Department](https://adventofcode.com/2026/day/4)  | 00:06:34 | 00:11:06 | ~800  |
+<!-- | 04  | [Printing Department](https://adventofcode.com/2026/day/4)  | 00:06:34 | 00:11:06 | ~800  |
 | 05  | [Cafeteria](https://adventofcode.com/2026/day/5)            | 00:03:15 | 00:16:43 | ~900  |
 | 06  | [Trash Compactor](https://adventofcode.com/2026/day/6)      | 00:06:39 | 00:18:19 | ~600  |
 | 07  | [Laboratories](https://adventofcode.com/2026/day/7)         | 00:07:59 | 00:13:20 | ~500  |
