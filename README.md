@@ -26,10 +26,10 @@
 | 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | 00:05:01 | 00:14:32 | ~450  |
 | 03  | [Foggy Forest](https://adventofcode.com/2026/day/3)         | 00:10:55 | 00:29:27 | ~1200 |
 | 04  | [Perilous Pier](https://adventofcode.com/2026/day/4)        | 00:29:42 | 00:37:31 | ~1500 |
+| 05  | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | 00:23:35 | 00:27:32 | ???   |
+| 06  | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | 00:37:22 | 14:31:52 | ???   |
 
-<!-- | 05 | [NAME](https://adventofcode.com/2026/day/5) | 00:03:15 | 00:16:43 | ~900 |
-| 06 | [NAME](https://adventofcode.com/2026/day/6) | 00:06:39 | 00:18:19 | ~600 |
-| 07 | [NAME](https://adventofcode.com/2026/day/7) | 00:07:59 | 00:13:20 | ~500 |
+<!-- | 07 | [NAME](https://adventofcode.com/2026/day/7) | 00:07:59 | 00:13:20 | ~500 |
 | 08 | [NAME](https://adventofcode.com/2026/day/8) | 00:28:33 | 00:38:55 | ~1500 |
 | 09 | [NAME](https://adventofcode.com/2026/day/9) | 00:05:05 | 01:18:14 | ~1500 |
 | 10 | [NAME](https://adventofcode.com/2026/day/10) | 00:21:23 | 00:56:26 | ~600 |
