@@ -11,9 +11,9 @@
 ![2023](https://img.shields.io/badge/2023-50_stars-gold)
 ![2024](https://img.shields.io/badge/2024-50_stars-gold)
 ![2025](https://img.shields.io/badge/2025-24_stars-gold)
-![2026](https://img.shields.io/badge/2022-4_stars-gold)
+![2026](https://img.shields.io/badge/2022-14_stars-gold)
 
-![Total](https://img.shields.io/badge/Total-222_stars-gold)
+![Total](https://img.shields.io/badge/Total-232_stars-gold)
 
 ## Placements and Timings
 
@@ -28,9 +28,9 @@
 | 04  | [Perilous Pier](https://adventofcode.com/2026/day/4)        | 00:29:42 | 00:37:31 | ~1500 |
 | 05  | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | 00:23:35 | 00:27:32 | ???   |
 | 06  | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | 00:37:22 | 14:31:52 | ???   |
+| 07  | [Lava Flows](https://adventofcode.com/2026/day/7)           | 00:13:10 | 01:33:01 | ~1000 |
 
-<!-- | 07 | [NAME](https://adventofcode.com/2026/day/7) | 00:07:59 | 00:13:20 | ~500 |
-| 08 | [NAME](https://adventofcode.com/2026/day/8) | 00:28:33 | 00:38:55 | ~1500 |
+<!-- | 08 | [NAME](https://adventofcode.com/2026/day/8) | 00:28:33 | 00:38:55 | ~1500 |
 | 09 | [NAME](https://adventofcode.com/2026/day/9) | 00:05:05 | 01:18:14 | ~1500 |
 | 10 | [NAME](https://adventofcode.com/2026/day/10) | 00:21:23 | 00:56:26 | ~600 |
 | 11 | [NAME](https://adventofcode.com/2026/day/11) | 00:04:58 | 00:21:56 | ~800 |
