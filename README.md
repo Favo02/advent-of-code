@@ -30,9 +30,9 @@
 | 06  | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | 00:37:22 | 14:31:52 | ???   |
 | 07  | [Lava Flows](https://adventofcode.com/2026/day/7)           | 00:13:10 | 01:33:01 | ~1000 |
 | 08  | [Word Pass](https://adventofcode.com/2026/day/8)            | 00:09:27 | 00:51:48 | ~1000 |
+| 09  | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | 01:14:25 | 02:23:45 | ~900  |
 
-<!-- | 09 | [NAME](https://adventofcode.com/2026/day/9) | 00:05:05 | 01:18:14 | ~1500 |
-| 10 | [NAME](https://adventofcode.com/2026/day/10) | 00:21:23 | 00:56:26 | ~600 |
+<!-- | 10 | [NAME](https://adventofcode.com/2026/day/10) | 00:21:23 | 00:56:26 | ~600 |
 | 11 | [NAME](https://adventofcode.com/2026/day/11) | 00:04:58 | 00:21:56 | ~800 |
 | 12 | [NAME](https://adventofcode.com/2026/day/12) | 00:46:55 | 00:47:00 | ~1200 | -->
 
