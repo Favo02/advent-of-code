@@ -11,9 +11,9 @@
 ![2023](https://img.shields.io/badge/2023-50_stars-gold)
 ![2024](https://img.shields.io/badge/2024-50_stars-gold)
 ![2025](https://img.shields.io/badge/2025-24_stars-gold)
-![2026](https://img.shields.io/badge/2022-16_stars-gold)
+![2026](https://img.shields.io/badge/2022-20_stars-gold)
 
-![Total](https://img.shields.io/badge/Total-234_stars-gold)
+![Total](https://img.shields.io/badge/Total-238_stars-gold)
 
 ## Placements and Timings
 
@@ -31,9 +31,9 @@
 | 07  | [Lava Flows](https://adventofcode.com/2026/day/7)           | 00:13:10 | 01:33:01 | ~1000 |
 | 08  | [Word Pass](https://adventofcode.com/2026/day/8)            | 00:09:27 | 00:51:48 | ~1000 |
 | 09  | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | 01:14:25 | 02:23:45 | ~900  |
+| 10  | [Icy Expanse](https://adventofcode.com/2026/day/10)         | 00:13:45 | 01:13:20 | ~800  |
 
-<!-- | 10 | [NAME](https://adventofcode.com/2026/day/10) | 00:21:23 | 00:56:26 | ~600 |
-| 11 | [NAME](https://adventofcode.com/2026/day/11) | 00:04:58 | 00:21:56 | ~800 |
+<!-- | 11 | [NAME](https://adventofcode.com/2026/day/11) | 00:04:58 | 00:21:56 | ~800 |
 | 12 | [NAME](https://adventofcode.com/2026/day/12) | 00:46:55 | 00:47:00 | ~1200 | -->
 
 Since the global leaderboard is [no longer visible](https://adventofcode.com/2026/about#faq_leaderboard), the ranks shown are approximate and based on the total number of solves listed on the [stats page](https://adventofcode.com/2026/stats) at the time I completed each problem.
