@@ -11,30 +11,29 @@
 ![2023](https://img.shields.io/badge/2023-50_stars-gold)
 ![2024](https://img.shields.io/badge/2024-50_stars-gold)
 ![2025](https://img.shields.io/badge/2025-24_stars-gold)
-![2026](https://img.shields.io/badge/2022-22_stars-gold)
+![2026](https://img.shields.io/badge/2022-24_stars-gold)
 
-![Total](https://img.shields.io/badge/Total-240_stars-gold)
+![Total](https://img.shields.io/badge/Total-242_stars-gold)
 
 ## Placements and Timings
 
 <details>
   <summary>2026</summary>
 
-| Day | Name                                                        | Time     | Time     | ~Rank |
-| :-: | ----------------------------------------------------------- | -------- | -------- | ----- |
-| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)           | 00:02:51 | 00:03:33 | ~200  |
-| 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | 00:05:01 | 00:14:32 | ~450  |
-| 03  | [Foggy Forest](https://adventofcode.com/2026/day/3)         | 00:10:55 | 00:29:27 | ~1200 |
-| 04  | [Perilous Pier](https://adventofcode.com/2026/day/4)        | 00:29:42 | 00:37:31 | ~1500 |
-| 05  | [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | 00:23:35 | 00:27:32 | ???   |
-| 06  | [Obscured Airfield](https://adventofcode.com/2026/day/6)    | 00:37:22 | 14:31:52 | ???   |
-| 07  | [Lava Flows](https://adventofcode.com/2026/day/7)           | 00:13:10 | 01:33:01 | ~1000 |
-| 08  | [Word Pass](https://adventofcode.com/2026/day/8)            | 00:09:27 | 00:51:48 | ~1000 |
-| 09  | [Peaceful Parlor](https://adventofcode.com/2026/day/9)      | 01:14:25 | 02:23:45 | ~900  |
-| 10  | [Icy Expanse](https://adventofcode.com/2026/day/10)         | 00:13:45 | 01:13:20 | ~800  |
-| 11  | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | 00:04:34 | 00:22:43 | ~500  |
-
-<!-- | 12 | [NAME](https://adventofcode.com/2026/day/12) | 00:46:55 | 00:47:00 | ~1200 | -->
+| Day | Name                                                          | Time     | Time     | ~Rank |
+| :-: | ------------------------------------------------------------- | -------- | -------- | ----- |
+| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)             | 00:02:51 | 00:03:33 | ~200  |
+| 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2)   | 00:05:01 | 00:14:32 | ~450  |
+| 03  | [Foggy Forest](https://adventofcode.com/2026/day/3)           | 00:10:55 | 00:29:27 | ~1200 |
+| 04  | [Perilous Pier](https://adventofcode.com/2026/day/4)          | 00:29:42 | 00:37:31 | ~1500 |
+| 05  | [Rhythmic Factory](https://adventofcode.com/2026/day/5)       | 00:23:35 | 00:27:32 | ???   |
+| 06  | [Obscured Airfield](https://adventofcode.com/2026/day/6)      | 00:37:22 | 14:31:52 | ???   |
+| 07  | [Lava Flows](https://adventofcode.com/2026/day/7)             | 00:13:10 | 01:33:01 | ~1000 |
+| 08  | [Word Pass](https://adventofcode.com/2026/day/8)              | 00:09:27 | 00:51:48 | ~1000 |
+| 09  | [Peaceful Parlor](https://adventofcode.com/2026/day/9)        | 01:14:25 | 02:23:45 | ~900  |
+| 10  | [Icy Expanse](https://adventofcode.com/2026/day/10)           | 00:13:45 | 01:13:20 | ~800  |
+| 11  | [Sprawling Warehouse](https://adventofcode.com/2026/day/11)   | 00:04:34 | 00:22:43 | ~500  |
+| 12  | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | 00:50:12 | 00:50:16 | ~400  |
 
 Since the global leaderboard is [no longer visible](https://adventofcode.com/2026/about#faq_leaderboard), the ranks shown are approximate and based on the total number of solves listed on the [stats page](https://adventofcode.com/2026/stats) at the time I completed each problem.
 
